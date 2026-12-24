@@ -19,3 +19,7 @@ High-availability self-hosted runners for CI/CD pipelines:
 Note: Access to this labs environment is managed via Organization RBAC.
 
 For active development, please refer to our primary production repositories.
+
+---
+
+**Elhaus Labs** · [Elhaus Ops](https://github.com/elhaus-ops) · [Elhaus Tools](https://github.com/elhaus-tools) · [Elhaus Vault](https://github.com/elhaus-vault)
